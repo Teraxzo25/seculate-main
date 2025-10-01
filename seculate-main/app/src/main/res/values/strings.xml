@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Seculate</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_onboarding_1">Lend to profit, borrow to\nsucceed.</string>
+    <string name="description_onboarding_1">Borrow items, lend unused stuff and get\n paid, or access handy services — all within a\n trusted community.</string>
+
+    <string name="title_onboarding_2">Secure Collateral\n System</string>
+    <string name="description_onboarding_2">Optional fund locking protects lenders and\n builds trust — keeping items and the\n community safe.</string>
+
+    <string name="title_onboarding_3">Verified &amp; Rated\n Community</string>
+    <string name="description_onboarding_3">Know who you’re dealing with. Verified\n profiles, reviews, and ratings help you borrow\n and lend with confidence.</string>
+
+    <string name="title_onboarding_4">Flexible Plans,\n Transparent Fees</string>
+    <string name="description_onboarding_4">Access the platform with simple\n subscriptions. No hidden fees, just seamless\n peer-to-peer transactions.</string>
+</resources>

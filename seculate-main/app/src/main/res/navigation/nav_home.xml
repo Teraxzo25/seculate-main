@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_home"
+    app:startDestination="@id/home2">
+
+    <fragment
+        android:id="@+id/home2"
+        android:name="com.seculate.seculate.Home"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/borrow"
+        android:name="com.seculate.seculate.Borrow"
+        android:label="fragment_borrow"
+        tools:layout="@layout/fragment_borrow" />
+    <fragment
+        android:id="@+id/postAd"
+        android:name="com.seculate.seculate.PostAd"
+        android:label="fragment_post_ad"
+        tools:layout="@layout/fragment_post_ad" />
+    <fragment
+        android:id="@+id/services"
+        android:name="com.seculate.seculate.Services"
+        android:label="fragment_services"
+        tools:layout="@layout/fragment_services" />
+    <fragment
+        android:id="@+id/more"
+        android:name="com.seculate.seculate.More"
+        android:label="fragment_more"
+        tools:layout="@layout/fragment_more" />
+</navigation>
